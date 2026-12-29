@@ -517,7 +517,7 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
             <meta content='width=device-width, initial-scale=1, minimum-scale=1, user-scalable=yes' name='viewport'/>
             <meta content='31dc76b8d3a1ad64' name='yandex-verification'/>
             <b:if cond='data:view.isHomepage'>
-  			<title><data:blog.title.escaped/></title>
+  			<title>The Bukit Besi: Direktori Cawangan &amp; Panduan Malaysia</title>
   			<meta expr:content='data:blog.metaDescription.escaped' name='description'/>
 			<b:elseif cond='data:view.isPost'/>
   			<title><data:view.title.escaped/></title>
@@ -584,9 +584,7 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
               <meta content='#2563eb' name='msapplication-TileColor'/>
               <meta expr:content='data:skin.vars.browser_bg' name='theme-color'/>
               <b:include name='customOpenGraphMetaData'/>
-<!-- hreflang: BM primary, EN secondary, x-default = BM -->
-<link expr:href='data:view.url.canonical' hreflang='ms' rel='alternate'/>
-<link expr:href='data:view.url.canonical' hreflang='x-default' rel='alternate'/>
+<!-- hreflang removed: the blog has no translated pairs, and a self-only hreflang='ms' mislabelled English posts. Language comes from <html lang>. -->
 
               <b:if cond='data:blog.feedLinks'>
                 <data:blog.feedLinks/>
@@ -2836,6 +2834,36 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
                       //]]>
                       </script>
                       </b:if>
+                      <!-- TBB related tool START: server-rendered link from matching posts to tool.thebukitbesi.com (crawlable, no CLS). Rules match the post URL. -->
+                      <b:if cond='data:view.isPost'>
+                        <b:if cond='data:view.url.canonical contains &quot;rahnu&quot;'>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/kalkulator-ar-rahnu/'>Kalkulator Ar-Rahnu</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;jnt-&quot; or data:view.url.canonical contains &quot;-jnt&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/semak-tracking-jnt/'>Semak Tracking J&amp;T Express</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;gdex&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/semak-tracking-gdex/'>Semak Tracking GDEX</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;city-link&quot; or data:view.url.canonical contains &quot;citylink&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/semak-tracking-citylink/'>Semak Tracking City-Link Express</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;ninja-van&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/semak-tracking-ninja-van/'>Semak Tracking Ninja Van</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;jpj&quot; or data:view.url.canonical contains &quot;roadtax&quot; or data:view.url.canonical contains &quot;lesen-memandu&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/kalkulator-roadtax/'>Kalkulator Roadtax</a> &#183; <a href='https://tool.thebukitbesi.com/kos-lesen-memandu/'>Kos Lesen Memandu</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;pos-laju&quot; or data:view.url.canonical contains &quot;poslaju&quot; or data:view.url.canonical contains &quot;pejabat-pos&quot; or data:view.url.canonical contains &quot;pos-malaysia&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/semak-tracking-pos-laju/'>Semak Tracking Pos Laju</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;best-express&quot; or data:view.url.canonical contains &quot;flash-express&quot; or data:view.url.canonical contains &quot;skynet&quot; or data:view.url.canonical contains &quot;dhl-express&quot; or data:view.url.canonical contains &quot;abx-express&quot; or data:view.url.canonical contains &quot;shopee-express&quot; or data:view.url.canonical contains &quot;fedex&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/semak-tracking-parcel/'>Semak Tracking Parcel Semua Kurier</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;lhdn&quot; or data:view.url.canonical contains &quot;cukai-pendapatan&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/kalkulator-cukai-pendapatan/'>Kalkulator Cukai Pendapatan</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;ptptn&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/kalkulator-ptptn/'>Kalkulator Bayaran Balik PTPTN</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;perkeso&quot; or data:view.url.canonical contains &quot;socso&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/kalkulator-sip-perkeso/'>Kalkulator SIP PERKESO</a></aside>
+                        <b:elseif cond='data:view.url.canonical contains &quot;kwsp&quot;'/>
+                          <aside class='tbb-toolcard'><span class='tbb-toolcard__label'>Alat percuma berkaitan</span><a href='https://tool.thebukitbesi.com/kalkulator-kwsp/'>Kalkulator KWSP</a></aside>
+                        </b:if>
+                        <style>.tbb-toolcard{display:block;margin:1.5rem 0;padding:.85rem 1rem;border:1px solid rgba(127,127,127,.35);border-radius:10px;line-height:1.6}.tbb-toolcard__label{display:block;font-weight:700;margin-bottom:.2rem}.tbb-toolcard a{font-weight:600}</style>
+                      </b:if>
+                      <!-- TBB related tool END -->
                       <b:if cond='data:post.body contains &quot;nextPage&quot;'>
                         <!-- Post Pagination -->
                         <div class='pagination'/>
