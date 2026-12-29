@@ -7,142 +7,142 @@
 <b:switch var='data:blog.canonicalUrl'>
 <b:case value='https://www.thebukitbesi.com/p/ai-art-prompt-optimizer-create-perfect.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/ai-prompt-generator/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/ai-prompt-generator/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/ai-prompt-generator/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/ai-paraphraser-tool.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/paraphrasing-tool/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/paraphrasing-tool/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/paraphrasing-tool/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/ai-video-prompt.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/ai-prompt-generator/#m=video' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/ai-prompt-generator/#m=video");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/ai-prompt-generator/#m=video&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/best-javascript-minifier-online.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/javascript-minifier/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/javascript-minifier/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/javascript-minifier/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/bmi-calculator-malaysia.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/bmi-calculator-malaysia/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/bmi-calculator-malaysia/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/bmi-calculator-malaysia/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/cartoonizer-ai-tool.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/photo-to-cartoon/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/photo-to-cartoon/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/photo-to-cartoon/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/color-contrast.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/color-contrast-checker/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/color-contrast-checker/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/color-contrast-checker/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/convert-case.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/case-converter/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/case-converter/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/case-converter/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/css-minifier-tool.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/css-minifier/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/css-minifier/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/css-minifier/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/currency-converter-malaysia.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/currency-converter-malaysia/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/currency-converter-malaysia/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/currency-converter-malaysia/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/faq-formatter-tool.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/schema-markup-generator/#type=faq' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/schema-markup-generator/#type=faq");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/schema-markup-generator/#type=faq&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/find-replace-text.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/find-and-replace/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/find-and-replace/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/find-and-replace/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/free-ai-image-generator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/ai-image-generator/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/ai-image-generator/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/ai-image-generator/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/free-privacy-policy-generator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/privacy-policy-generator/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/privacy-policy-generator/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/privacy-policy-generator/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/free-word-counter-seo-keyword-density.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/word-counter/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/word-counter/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/word-counter/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/github-link-converter.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/github-to-jsdelivr/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/github-to-jsdelivr/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/github-to-jsdelivr/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/html-beautifier-online.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/html-beautifier/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/html-beautifier/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/html-beautifier/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/html-table-generator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/html-table-generator/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/html-table-generator/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/html-table-generator/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/image-converter.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/image-converter/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/image-converter/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/image-converter/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/image-to-prompt.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/image-to-prompt/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/image-to-prompt/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/image-to-prompt/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/javascript-minifier-obfuscator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/javascript-minifier/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/javascript-minifier/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/javascript-minifier/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/json-formatter-validator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/json-formatter/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/json-formatter/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/json-formatter/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/json-schema-markup-generator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/schema-markup-generator/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/schema-markup-generator/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/schema-markup-generator/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/kalkulator-bmi.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/kalkulator-bmi/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/kalkulator-bmi/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/kalkulator-bmi/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/kalkulator-faraid.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/kalkulator-faraid/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/kalkulator-faraid/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/kalkulator-faraid/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/kalkulator-jantina-bayi.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/kalkulator-tarikh-bersalin/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/kalkulator-tarikh-bersalin/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/kalkulator-tarikh-bersalin/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/kalkulator-kalori.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/kalkulator-kalori/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/kalkulator-kalori/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/kalkulator-kalori/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/kalkulator-saiz-kasut.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/kalkulator-saiz-kasut/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/kalkulator-saiz-kasut/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/kalkulator-saiz-kasut/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/kalkulator-zakat.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/kalkulator-zakat-pendapatan/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/kalkulator-zakat-pendapatan/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/kalkulator-zakat-pendapatan/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/online-notepad.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/online-notepad/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/online-notepad/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/online-notepad/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/online-photoshop.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/photo-editor/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/photo-editor/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/photo-editor/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/parse-html.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/parse-html/#mode=html&amp;dir=encode' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/parse-html/#mode=html&amp;dir=encode");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/parse-html/#mode=html&amp;dir=encode&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/parser-unparser.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/parse-html/#mode=js&amp;dir=encode' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/parse-html/#mode=js&amp;dir=encode");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/parse-html/#mode=js&amp;dir=encode&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/pdf-converter.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/pdf-converter/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/pdf-converter/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/pdf-converter/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/remove-characters-from-text.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/find-and-replace/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/find-and-replace/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/find-and-replace/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/robotstxt-generator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/robots-txt-generator/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/robots-txt-generator/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/robots-txt-generator/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/secure-link-generator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/utm-builder/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/utm-builder/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/utm-builder/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/semak-tracking-semua-kurier-di-malaysia.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/semak-tracking-parcel/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/semak-tracking-parcel/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/semak-tracking-parcel/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/seo-meta-analyzer-tool.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/meta-tag-checker/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/meta-tag-checker/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/meta-tag-checker/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/sticker-whatsapp-maker.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/whatsapp-sticker-maker/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/whatsapp-sticker-maker/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/whatsapp-sticker-maker/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/text-to-html-converter.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/text-to-html/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/text-to-html/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/text-to-html/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/video-schema-markup-generator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/schema-markup-generator/#type=video' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/schema-markup-generator/#type=video");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/schema-markup-generator/#type=video&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/webp-image-converter.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/image-converter/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/image-converter/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/image-converter/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/whatsapp-link-creator.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/whatsapp-link-generator/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/whatsapp-link-generator/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/whatsapp-link-generator/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/whatsapp-sticker-maker.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/whatsapp-sticker-maker/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/whatsapp-sticker-maker/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/whatsapp-sticker-maker/&quot;);</script>
 <b:case value='https://www.thebukitbesi.com/p/word-counter.html'/>
 <meta content='0; url=https://tool.thebukitbesi.com/word-counter/' http-equiv='refresh'/>
-<script>location.replace("https://tool.thebukitbesi.com/word-counter/");</script>
+<script>location.replace(&quot;https://tool.thebukitbesi.com/word-counter/&quot;);</script>
 </b:switch>
 <!-- TBB tool redirects END -->
       <meta charset='utf-8'/>
@@ -184,17 +184,17 @@
     <Variable name="text.font" description="Text Font" type="font" family="Inter" default="normal 400 14px $(family)" value="normal 400 14px $(family)"/>
 </Group>
 <Group description="Background" selector="body">
-    <Variable name="background.color" description="Body Background (Boxed)" type="color" default="#f3f4f6"  value="#f3f4f6"/>
-    <Variable name="outer.bg" description="Outer Background" type="color" default="#ffffff"  value="#ffffff"/>
+    <Variable name="background.color" description="Body Background (Boxed)" type="color" default="#f3f4f6" value="#f3f4f6"/>
+    <Variable name="outer.bg" description="Outer Background" type="color" default="#ffffff" value="#ffffff"/>
     <Variable name="modal.bg" description="Modal Background" type="color" default="#ffffff" value="#ffffff"/>
-    <Variable name="gray" description="Gray Background" type="color" default="#f3f4f6"  value="#f3f4f6"/>
-    <Variable name="border" description="Border Color" type="color" default="$(gray)"  value="#f3f4f6"/>
+    <Variable name="gray" description="Gray Background" type="color" default="#f3f4f6" value="#f3f4f6"/>
+    <Variable name="border" description="Border Color" type="color" default="$(gray)" value="#f3f4f6"/>
 </Group>
 <Group description="Colors" selector="body">
     <Variable name="accent.color" description="Accent Color" type="color" default="#2563eb" value="#2563eb"/>
     <Variable name="title.color" description="Title Color" type="color" default="#111827" value="#111827"/>
     <Variable name="title.hover.color" description="Title Hover Color" type="color" default="$(accent.color)" value="#2563eb"/>
-    <Variable name="text.color" description="Text Color" type="color" default="#4b5563"  value="#4b5563"/>
+    <Variable name="text.color" description="Text Color" type="color" default="#4b5563" value="#4b5563"/>
     <Variable name="summary.color" description="Summary Color" type="color" default="#6b7280" value="#6b7280"/>
     <Variable name="meta.color" description="Meta Color" type="color" default="#6b7280" value="#6b7280"/>
 </Group>
@@ -247,16 +247,16 @@
     <Variable name="dark.meta" description="Meta Color" type="color" default="#9ca3af" value="#9ca3af"/>
 </Group>
 <Group description="Miscellaneous" selector="body">
-    <Variable name="rgba" description="RGBA Key (Overlay)" type="color" default="#111827"  value="#111827"/>
-    <Variable name="browser.bg" description="Browser Tab Background" type="color" default="#111827"  value="#111827"/>
+    <Variable name="rgba" description="RGBA Key (Overlay)" type="color" default="#111827" value="#111827"/>
+    <Variable name="browser.bg" description="Browser Tab Background" type="color" default="#111827" value="#111827"/>
 </Group>
 <Variable name="body.background" description="Background" type="background" color="$(background.color)" default="$(color) none repeat fixed top left" value="$(color) none repeat fixed top left"/>
-<Variable name="body.background.color" description="Comments Background" hideEditor="true" type="color" default="transparent"  value="transparent"/>
+<Variable name="body.background.color" description="Comments Background" hideEditor="true" type="color" default="transparent" value="transparent"/>
 <Variable name="body.title.color" description="Comments Color" hideEditor="true" type="color" default="$(title.color)" value="#111827"/>
-<Variable name="body.text.color" description="Comments Text Color" hideEditor="true" type="color" default="$(text.color)"  value="#4b5563"/>
-<Variable name="body.link.color" description="Comments Link Color" hideEditor="true" type="color" default="$(accent.color)"  value="#2563eb"/>
-<Variable name="body.text.font" description="Comments Font 1" hideEditor="true" type="font" default="normal 400 16px inter, roboto, sans-serif !important"  value="normal 400 16px inter, roboto, sans-serif !important"/>
-<Variable name="body.action.font.large" description="Comments Font 2" hideEditor="true" type="font" default="normal 700 16px inter, roboto, sans-serif !important"  value="normal 700 16px inter, roboto, sans-serif !important"/>
+<Variable name="body.text.color" description="Comments Text Color" hideEditor="true" type="color" default="$(text.color)" value="#4b5563"/>
+<Variable name="body.link.color" description="Comments Link Color" hideEditor="true" type="color" default="$(accent.color)" value="#2563eb"/>
+<Variable name="body.text.font" description="Comments Font 1" hideEditor="true" type="font" default="normal 400 16px inter, roboto, sans-serif !important" value="normal 400 16px inter, roboto, sans-serif !important"/>
+<Variable name="body.action.font.large" description="Comments Font 2" hideEditor="true" type="font" default="normal 700 16px inter, roboto, sans-serif !important" value="normal 700 16px inter, roboto, sans-serif !important"/>
 -- Customize Options (End) --*/
 
 /*-- CSS Variables --*/
@@ -2192,6 +2192,15 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
               <b:includable id='content'>
                 <b:include name='image-content'/>
               </b:includable>
+              <b:includable id='shrinkToFitStyle'>
+  <style type='text/css'>
+    .image-widget-shrink-to-fit {
+      max-width: 100%;
+      height: auto;
+      object-fit: scale-down;
+    }
+  </style>
+</b:includable>
             </b:widget>
             <b:widget id='LinkList205' locked='true' title='Advanced' type='LinkList' version='2' visible='true'>
               <b:widget-settings>
@@ -2247,7 +2256,7 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
                           <b:section class='main-logo' id='main-logo' maxwidgets='1' name='Header Logo' showaddelement='no'>
                             <b:widget id='Image50' locked='true' title='Bukit Besi Blog' type='Image' version='2' visible='true'>
                               <b:widget-settings>
-                                <b:widget-setting name='displayUrl'>https://blogger.googleusercontent.com/img/a/AVvXsEjg_i3z-pM5pwW9rrxng9yxAid752wztRoYtXdfiuNLCMV488nJJMmuiym6UjaCFSBTvsPEuc6hE3-LhtqYQpFwrvt0-teG1taS9MNdlKhvz07XlmTxOA8HGCaxrpTjmHxD3LypplU3CGbWoUP7Ujz3GaiMOHzEN_2utsudaZ5w2D_RYvIodNBsJJ_pkSz8=s597</b:widget-setting>
+                                <b:widget-setting name='displayUrl'>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJWPiBAjYK9Q6vJqey-G51omvddnfN8gAomPede6c-x3zMLy8TpCuzsnBrWTC_ArcFVfdWwpernyN7c_KZ86HNRy01iJzcDoPaO-rL0W76CCaTd3Ynjs3Fge5JuKfjWD5AwWzpfs0GZm13uKpJ1FFRR-VOBywZh-WAAGfauK_RE9SMaSIA1vqtV1utXV6y/s1600/the-bukit-besi-header.jpg</b:widget-setting>
                                 <b:widget-setting name='displayHeight'>133</b:widget-setting>
                                 <b:widget-setting name='sectionWidth'>150</b:widget-setting>
                                 <b:widget-setting name='shrinkToFit'>false</b:widget-setting>
@@ -2262,6 +2271,15 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
                               <b:includable id='content'>
                                 <b:include name='image-content'/>
                               </b:includable>
+                              <b:includable id='shrinkToFitStyle'>
+  <style type='text/css'>
+    .image-widget-shrink-to-fit {
+      max-width: 100%;
+      height: auto;
+      object-fit: scale-down;
+    }
+  </style>
+</b:includable>
                             </b:widget>
                           </b:section>
                           <b:else/>
@@ -2288,7 +2306,7 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
                               <b:widget-setting name='text-4'>Tool Hub</b:widget-setting>
                               <b:widget-setting name='text-6'>Contact</b:widget-setting>
                               <b:widget-setting name='sorting'>NONE</b:widget-setting>
-                              <b:widget-setting name='link-1'>/p/about-me.html</b:widget-setting>
+                              <b:widget-setting name='link-1'>/p/about.html</b:widget-setting>
                               <b:widget-setting name='link-2'>{getPosts} $label={Pendidikan/Direktori/Informasi/Islamik/Kesihatan/Resepi/Kewangan/Tutorial/Teknologi/}</b:widget-setting>
                               <b:widget-setting name='link-0'>/</b:widget-setting>
                             </b:widget-settings>
@@ -3482,7 +3500,7 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
                     <b:section class='footer-info' cond='data:widgets any w =&gt; w.sectionId == &quot;footer-info&quot;' id='footer-info' maxwidgets='2' name='Footer Info' showaddelement='yes'>
                       <b:widget id='Image51' locked='true' title='The Bukit Besi Blog' type='Image' version='2' visible='true'>
                         <b:widget-settings>
-                          <b:widget-setting name='displayUrl'>https://blogger.googleusercontent.com/img/a/AVvXsEiCcoBnWEgLb9oteWZKrLAPHSdzxe6gwlqfdSwrv1HPU6ASdh_PqsNpVAjeLe33uc9gLzQIKBRK5QTbia_joA2bXk47b4CSHm4oVWB2bJ3hQ3P0fOMCrJXSbGhtALPQ7ycSxQUjRmeqSWovhL1Wjl0lEgFN7gSsF97E2g0oKtJQovusJJQCkUWFzTFdtl_T=s597</b:widget-setting>
+                          <b:widget-setting name='displayUrl'>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-xkIukHP3Sj3kVDQBI3FH17qeUrZgDTwR2EN5nH8nb99h2McZ7vQ-hoV9r-s2lbcfGyBrkg0mvidCieeFX0EjHky8McDEx7xMZK7T2olNTOCtLv-JdH1iK-_rzYz3Iy6ojjX8jnplXwgRuLh-HiHnmUN2i25q5hIXiOx8Ft7A_ox6pfwUsM0pBj__-jfc/s1600/bukit-besi-footer.png</b:widget-setting>
                           <b:widget-setting name='displayHeight'>133</b:widget-setting>
                           <b:widget-setting name='sectionWidth'>150</b:widget-setting>
                           <b:widget-setting name='shrinkToFit'>false</b:widget-setting>
@@ -3497,6 +3515,15 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
                         <b:includable id='content'>
                           <b:include name='image-content'/>
                         </b:includable>
+                        <b:includable id='shrinkToFitStyle'>
+  <style type='text/css'>
+    .image-widget-shrink-to-fit {
+      max-width: 100%;
+      height: auto;
+      object-fit: scale-down;
+    }
+  </style>
+</b:includable>
                       </b:widget>
                       <b:widget id='LinkList203' locked='true' title='' type='LinkList' version='2' visible='true'>
                         <b:widget-settings>
@@ -3596,7 +3623,7 @@ html ins.adsbygoogle-noablate,html ins.adsbygoogle[data-anchor-status],html ins.
                         <b:widget-setting name='text-5'>Contact</b:widget-setting>
                         <b:widget-setting name='text-4'>Sitemap</b:widget-setting>
                         <b:widget-setting name='sorting'>NONE</b:widget-setting>
-                        <b:widget-setting name='link-1'>/p/about-me.html</b:widget-setting>
+                        <b:widget-setting name='link-1'>/p/about.html</b:widget-setting>
                         <b:widget-setting name='link-2'>https://tool.thebukitbesi.com/</b:widget-setting>
                         <b:widget-setting name='link-0'>/</b:widget-setting>
                       </b:widget-settings>
