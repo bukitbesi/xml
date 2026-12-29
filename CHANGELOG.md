@@ -6,6 +6,19 @@ Format: `[version] YYYY-MM-DD`
 
 ---
 
+## [2.2.2] — 2026-12-29
+
+### Added — Internal links to tool.thebukitbesi.com
+- Single posts whose URL names a courier, LHDN, PTPTN, PERKESO, KWSP, JPJ or Ar-Rahnu topic now get one server-rendered "Alat percuma berkaitan" card after the post body, linking to the matching Bahasa Melayu tracker or calculator. About 150 indexed posts match, and they drew about 50,000 of the blog's 143,500 Search impressions in the last 12 months. Before this, the only blog link to the tool site was the menu link to its home page. Courier posts link to the tracking page only, not the "terdekat" finder, so the blog's own branch posts are not competing with a tool page.
+
+### Changed
+- Homepage `<title>` is now "The Bukit Besi: Direktori Cawangan & Panduan Malaysia" (was the bare blog name).
+
+### Removed
+- Self-only `hreflang="ms"` and `x-default` links. The blog has no translated pairs, and the tag mislabelled English posts as Malay. `<html lang>` still declares the language.
+
+---
+
 ## [2.2.1] — 2026-09-07
 
 ### Fixed — Widget rendering / thumbnails
